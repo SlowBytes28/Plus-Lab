@@ -6,8 +6,8 @@
 
 ## Descargas y estado
 
-- [Chromium / Opera — Plus Lab 2.3.0 (ZIP)](https://github.com/SlowBytes28/Plus-Lab/raw/refs/heads/main/releases/Plus-Lab-2.3.0-Chromium-CANDIDATO.zip): extraé el archivo y cargá la carpeta con `manifest.json` en modo desarrollador.
-- [Firefox — código candidato 2.3.0 (ZIP)](https://github.com/SlowBytes28/Plus-Lab/raw/refs/heads/main/releases/Plus-Lab-2.3.0-Firefox-CANDIDATO.zip): **no firmado**, carga temporal desde `about:debugging#/runtime/this-firefox`. No es un XPI instalable de forma permanente.
+- [Chromium / Opera — Plus Lab 2.3.0 (ZIP)](https://github.com/SlowBytes28/Plus-Lab/releases/download/v2.3.0/Plus-Lab-2.3.0-Chromium-CANDIDATO.zip): extraé el archivo y cargá la carpeta con `manifest.json` en modo desarrollador.
+- [Firefox — código candidato 2.3.0 (ZIP)](https://github.com/SlowBytes28/Plus-Lab/releases/download/v2.3.0/Plus-Lab-2.3.0-Firefox-CANDIDATO.zip): **no firmado**, carga temporal desde `about:debugging#/runtime/this-firefox`. No es un XPI instalable de forma permanente.
 - **Mozilla Add-ons:** ficha enviada, pendiente de revisión. Se agregará aquí el enlace oficial al entrar en catálogo.
 - **Opera Add-ons:** ficha y capturas enviadas; moderación pendiente. Se agregará el enlace oficial cuando se publique.
 

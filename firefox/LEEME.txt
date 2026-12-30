@@ -1,0 +1,3 @@
+Plus Lab for YouTube — 2.3.0 candidato para tiendas.
+Conserva las funciones de navegación, color estático de progreso, SponsorBlock, ajustes, región y reproducción. Marca y icono propios. En apariencia: logo nativo sin modificar o símbolo y texto Plus Lab personalizados; se conservan color y arcoíris aplicados a Plus Lab. La versión anterior 2.2.1 sigue intacta en GitHub. No firmado ni publicado aún. Pruebas reales pendientes.
+Privacidad: https://github.com/SlowBytes28/YouTube-Plus/blob/main/PRIVACY.md

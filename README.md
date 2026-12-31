@@ -21,6 +21,18 @@
 
 Si necesitás instalar permanentemente en Firefox ahora, la versión original [YouTube+ 2.2.1 tiene XPI firmado](https://github.com/SlowBytes28/YouTube-Plus/releases/tag/v2.2.1).
 
+## Tutorial de instalación
+
+Dos guías ilustradas, no capturas reales. El ZIP de Chromium es una instalación manual; en Firefox la carga del candidato es temporal hasta la firma y revisión de Mozilla.
+
+### Chromium · Opera, Chrome y compatibles
+
+![Guía ilustrada: descargar y extraer ZIP 2.3.1, activar modo desarrollador en Opera o Chromium, cargar la carpeta con manifest.json y recargar al actualizar.](assets/plus-lab-chromium-instalacion.gif)
+
+### Firefox · instalación temporal
+
+![Guía ilustrada: activar carga temporal de Firefox mediante about:debugging; firma permanente pendiente de Mozilla.](assets/plus-lab-firefox-instalacion.gif)
+
 ## Funciones
 
 - Barra lateral configurable y Ajustes integrados en YouTube.

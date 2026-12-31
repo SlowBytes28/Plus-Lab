@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Plus Lab for YouTube™",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "description": "Personaliza la navegación y reproducción en YouTube con controles configurables y preferencias locales.",
   "content_scripts": [
     {

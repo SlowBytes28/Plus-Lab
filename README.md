@@ -2,13 +2,19 @@
 <h1 align="center">Plus Lab</h1>
 <p align="center">Una extensión independiente para personalizar YouTube.</p>
 
-**Edición 2.3.0 de prueba para tiendas de navegadores.** Es una variante de [YouTube+](https://github.com/SlowBytes28/YouTube-Plus), con identidad e icono propios. La edición original 2.2.1, con sus cinco presets, sigue disponible en ese repositorio.
+**Plus Lab 2.3.1: edición principal para tiendas de navegadores, candidata.** Es una variante de [YouTube+](https://github.com/SlowBytes28/YouTube-Plus), con identidad e icono propios. La edición clásica YouTube+, con sus cinco presets, sigue disponible en ese repositorio.
 
 ## Descargas y estado
 
+- [Chromium / Opera — Plus Lab 2.3.1 (ZIP)](https://github.com/SlowBytes28/Plus-Lab/raw/refs/heads/main/releases/Plus-Lab-2.3.1-Chromium-CANDIDATO.zip).
+- [Firefox — Plus Lab 2.3.1 (ZIP candidato)](https://github.com/SlowBytes28/Plus-Lab/raw/refs/heads/main/releases/Plus-Lab-2.3.1-Firefox-CANDIDATO.zip): sin firmar, solo pruebas temporales; identificador independiente.
+- Corrección de región: EE. UU. sin abrir el menú de perfil. 16 pruebas de regresión; validación en el navegador del usuario pendiente.
+
+### Versión anterior 2.3.0
+
 - [Chromium / Opera — Plus Lab 2.3.0 (ZIP)](https://github.com/SlowBytes28/Plus-Lab/releases/download/v2.3.0/Plus-Lab-2.3.0-Chromium-CANDIDATO.zip): extraé el archivo y cargá la carpeta con `manifest.json` en modo desarrollador.
 - [Firefox — código candidato 2.3.0 (ZIP)](https://github.com/SlowBytes28/Plus-Lab/releases/download/v2.3.0/Plus-Lab-2.3.0-Firefox-CANDIDATO.zip): **no firmado**, carga temporal desde `about:debugging#/runtime/this-firefox`. No es un XPI instalable de forma permanente.
-- **Mozilla Add-ons:** ficha enviada, pendiente de revisión. Se agregará aquí el enlace oficial al entrar en catálogo.
+- **Mozilla Add-ons:** 2.3.0 pendiente de revisión; se prepara la corrección 2.3.1 independiente. Se agregará aquí el enlace oficial al entrar en catálogo.
 - **Opera Add-ons:** ficha y capturas enviadas; moderación pendiente. Se agregará el enlace oficial cuando se publique.
 
 Si necesitás instalar permanentemente en Firefox ahora, la versión original [YouTube+ 2.2.1 tiene XPI firmado](https://github.com/SlowBytes28/YouTube-Plus/releases/tag/v2.2.1).

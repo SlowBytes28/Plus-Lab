@@ -6,7 +6,9 @@
 
 ## Descargas y estado
 
-- [Chromium / Opera — Plus Lab 2.3.1 (ZIP)](https://github.com/SlowBytes28/Plus-Lab/raw/refs/heads/main/releases/Plus-Lab-2.3.1-Chromium-CANDIDATO.zip).
+[Ver todas las versiones en GitHub Releases](https://github.com/SlowBytes28/Plus-Lab/releases)
+
+- [Chromium / Opera — Plus Lab 2.3.1 (ZIP)](https://github.com/SlowBytes28/Plus-Lab/releases/download/v2.3.1/Plus-Lab-2.3.1-Chromium-CANDIDATO.zip).
 - [Firefox — Plus Lab 2.3.1 (ZIP candidato)](https://github.com/SlowBytes28/Plus-Lab/raw/refs/heads/main/releases/Plus-Lab-2.3.1-Firefox-CANDIDATO.zip): sin firmar, solo pruebas temporales; identificador independiente.
 - Corrección de región: EE. UU. sin abrir el menú de perfil. 16 pruebas de regresión; validación en el navegador del usuario pendiente.
 
